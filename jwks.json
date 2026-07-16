@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "chargeguard-sandbox-1",
+      "n": "szypvUaK3GGJYjrOhMRMKGl_5Bb9WVaUIE1Wi9DNdMBJ5hiDIBbe4pA8yO-sayqsvGcbIxg9vuGPZuj6q3keyILRZtsZA9gg6ssNMot6l0svdsyxMdwtaR7lAQSHSpaxNrbvhiWXveDHNQPEmJBCrHAM8HP3GHH0mBZoOlAgWeFYtesXJb62BRh12GX9xcZk4GBAeR_mqGAvjTzZ3EdsOt7YL5U8dafgRN9ka9HROQIeigz2IvneP1LPp6s6Qr9qeQY3mYVd6ntyEJKoKveP0EYOI7nml03liS6m_1KXV45S18b1NYk2_JRXxKw0uiVO6A3nQ8uTA0ma1g0ri33BTw",
+      "e": "AQAB"
+    }
+  ]
+}
